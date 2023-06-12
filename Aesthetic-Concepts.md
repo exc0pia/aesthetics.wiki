@@ -1,1 +1,1 @@
-Welcome to the CRUX MUNDI aesthetics wiki!
+Welcome to the **CRUX MUNDI** aesthetics wiki!
