@@ -5,20 +5,19 @@ Welcome to the Aesthetics Wiki! This wiki serves as a comprehensive resource for
 
 1. Introduction
 2. Ancient Greek Art
-3. Impressionism
-4. Roman Art
-5. Surrealism
-6. Minimalism
-7. Postmodernism
-8. Digital Art
-9. Futurism
-10. Bio Art
-11. Romantacism 
-12. Contemporary Art
-13. Realism
-14. Surrealism 
-15. Baroque 
-16. Cyberpunk
+3. Roman Art
+4. Romanticism
+5. Impressionism
+6. Realism
+7. Baroque
+8. Surrealism
+9. Minimalism
+10. Postmodernism
+11. Digital Art
+12. Futurism
+13. Bio Art
+14. Contemporary Art
+15. Cyberpunk
 
 
 ## Contributing to the Wiki
