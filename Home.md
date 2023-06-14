@@ -12,20 +12,20 @@ Enjoy your journey into the world of aesthetics!
 
 ## Table of Contents
 
-1. [Ancient Greek Art](wiki/ancient-greek-art.md)
-2. [Roman Art](pages/roman-art.md)
-3. [Romanticism](pages/romanticism.md)
-4. [Impressionism](pages/impressionism.md)
-5. [Realism](pages/realism.md)
-6. [Baroque](pages/baroque.md)
-7. [Surrealism](pages/surrealism.md)
-8. [Minimalism](pages/minimalism.md)
-9. [Postmodernism](pages/postmodernism.md)
-10. [Digital Art](pages/digital-art.md)
-11. [Futurism](pages/futurism.md)
-12. [Bio Art](pages/bio-art.md)
-13. [Contemporary Art](pages/contemporary-art.md)
-14. [Cyberpunk](pages/cyberpunk.md)
+1. [Ancient Greek Art](https://github.com/cruxmundi/aesthetics/wiki/Ancient-Greek-Art)
+2. [Roman Art](https://github.com/cruxmundi/aesthetics/wiki/Roman-Art)
+3. [Romanticism](https://github.com/cruxmundi/aesthetics/wiki/Romanticism)
+4. [Impressionism](https://github.com/cruxmundi/aesthetics/wiki/Impressionism)
+5. [Realism](https://github.com/cruxmundi/aesthetics/wiki/Realism)
+6. [Baroque](https://github.com/cruxmundi/aesthetics/wiki/Baroque)
+7. [Surrealism](https://github.com/cruxmundi/aesthetics/wiki/Surrealism)
+8. [Minimalism](https://github.com/cruxmundi/aesthetics/wiki/Minimalism)
+9. [Postmodernism](https://github.com/cruxmundi/aesthetics/wiki/Postmodernism)
+10. [Digital Art](https://github.com/cruxmundi/aesthetics/wiki/Digital-Art)
+11. [Futurism](https://github.com/cruxmundi/aesthetics/wiki/Futurism)
+12. [Bio Art](https://github.com/cruxmundi/aesthetics/wiki/Bio-Art)
+13. [Contemporary Art](https://github.com/cruxmundi/aesthetics/wiki/Contemporary-Art)
+14. [Cyberpunk](https://github.com/cruxmundi/aesthetics/wiki/Cyberpunk)
 
 Start your exploration by clicking on any of the links above to discover the fascinating world of each aesthetic movement.
 
