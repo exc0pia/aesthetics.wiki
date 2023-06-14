@@ -1,4 +1,4 @@
-![Baroque Art](assets/baroque.jpg)
+![Baroque Art](https://api.raindrop.io/v2/raindrop/591926007/file?type=image/jpeg)
 
 Baroque art is an artistic style that emerged in Europe in the late 16th century and continued into the 18th century. It is characterized by its dynamic and theatrical compositions, rich ornamentation, and a sense of movement and drama.
 
