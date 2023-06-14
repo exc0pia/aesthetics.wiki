@@ -1,4 +1,4 @@
-![Surrealism Art](assets/surrealism.jpg)
+![Surrealism Art](https://api.raindrop.io/v2/raindrop/591930023/file?type=image/jpeg)
 
 Surrealism is an artistic and literary movement that emerged in the early 20th century, emphasizing the exploration of the unconscious mind, dreams, and irrational elements. It sought to break free from rational constraints and tap into the realm of the subconscious.
 
