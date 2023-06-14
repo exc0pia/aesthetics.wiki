@@ -1,6 +1,6 @@
 # Ancient Greek Art
 
-![Ancient Greek Art](assets/ancient-greek-art.jpg)
+![Ancient Greek Art](https://api.raindrop.io/v2/raindrop/591814256/file?type=image/jpeg)
 
 Ancient Greek art refers to the artistic expressions of ancient Greece, spanning a period from the 8th century BCE to the 6th century CE. It is renowned for its emphasis on harmony, balance, and idealized representations of the human form.
 
