@@ -12,7 +12,7 @@ Enjoy your journey into the world of aesthetics!
 
 ## Table of Contents
 
-1. [Ancient Greek Art](pages/ancient-greek-art.md)
+1. [Ancient Greek Art](wiki/ancient-greek-art.md)
 2. [Roman Art](pages/roman-art.md)
 3. [Romanticism](pages/romanticism.md)
 4. [Impressionism](pages/impressionism.md)
