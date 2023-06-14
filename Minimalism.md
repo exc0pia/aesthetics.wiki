@@ -1,4 +1,4 @@
-![Minimalism Art](assets/minimalism.jpg)
+![Minimalism Art](https://api.raindrop.io/v2/raindrop/591930951/file?type=image/jpeg)
 
 Minimalism is an art movement that emerged in the mid-20th century as a reaction against the complexity expressionism. It emphasizes simplicity, austerity, and the reduction of form to its essential elements.
 
