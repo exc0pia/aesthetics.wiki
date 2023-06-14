@@ -1,4 +1,4 @@
-![Cyberpunk](assets/cyberpunk.jpg)
+![Cyberpunk](https://api.raindrop.io/v2/raindrop/592032892/file?type=image/jpeg)
 
 Cyberpunk is an aesthetic and cultural movement that emerged in the 1980s. It is characterized by its futuristic, dystopian, and high-tech themes, often exploring the intersection of technology, society, and identity. Inspired by science fiction literature and films, Cyberpunk has had a significant influence on various art forms, including literature, film, music, fashion, and visual arts.
 
