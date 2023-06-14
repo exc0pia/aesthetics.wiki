@@ -18,15 +18,15 @@ Impressionism emerged as a reaction against the strict academic standards of the
 
 ## Notable Artists and Artworks
 
-- **Claude Monet:** Monet is one of the most renowned Impressionist painters. His series of Water Lilies and Haystacks exemplify his fascination with capturing the effects of light and color.
+- **Claude Monet:** Monet is one of the most renowned Impressionist painters. His series of water lilies and haystacks exemplify his fascination with capturing the effects of light and color.
 
-- **Pierre-Auguste Renoir:** Renoir is known for his lively and joyous portrayals of people and outdoor scenes. His paintings often capture the beauty of social gatherings, dance, and leisure activities.
+- **Pierre-Auguste Renoir:** Renoir is known for his lively portrayals of people and outdoor scenes. His paintings often capture the beauty of social gatherings, dance, and leisure activities.
 
 - **Édouard Manet:** While not strictly an Impressionist, Manet's work greatly influenced the movement. His painting "Olympia" challenged the traditional standards of beauty and paved the way for the Impressionists' departure from academic conventions.
 
 ## Legacy and Influence
 
-Impressionism had a profound impact on the art world, challenging the established norms and paving the way for further artistic experimentation. It laid the groundwork for subsequent movements, such as Post-Impressionism, Fauvism, and even elements of Modernism. The influence of Impressionism can still be seen in contemporary art and its emphasis on capturing the fleeting and subjective nature of perception.
+Impressionism had a profound impact on the art world, challenging the established norms and paving the way for further artistic experimentation. The influence of Impressionism can still be seen in contemporary art and its emphasis on capturing the subjective nature of perception.
 
 ## References
 
