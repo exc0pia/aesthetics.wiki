@@ -1,4 +1,3 @@
-# Aesthetics Wiki
 
 Welcome to the Aesthetics Wiki! This wiki serves as a comprehensive resource for exploring various aesthetic movements throughout history. Dive into the world of art, design, and cultural expressions that have shaped the way we perceive aesthetics.
 
