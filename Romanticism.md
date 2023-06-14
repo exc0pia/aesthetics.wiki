@@ -1,5 +1,3 @@
-# Romanticism
-
 ![Romanticism](https://api.raindrop.io/v2/raindrop/591880329/file?type=image/jpeg)
 
 Romanticism was an artistic movement that emerged in Europe during the late 18th and early 19th centuries. It was a reaction against the rationality of the Enlightenment, emphasizing individual emotions, imagination, and the sublime.
