@@ -1,4 +1,4 @@
-![Futurism](assets/futurism.jpg)
+![Futurism](https://api.raindrop.io/v2/raindrop/591932572/file?type=image/jpeg)
 
 Futurism was an artistic and social movement that originated in Italy in the early 20th century. It celebrated modernity, technology, speed, and the dynamic energy of urban life. Futurism encompassed various art forms, including visual arts, literature, music, performance, and architecture.
 
