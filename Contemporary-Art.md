@@ -1,4 +1,4 @@
-![Contemporary Art](assets/contemporary-art.jpg)
+![Contemporary Art](https://api.raindrop.io/v2/raindrop/592032894/file?type=image/jpeg)
 
 Contemporary Art refers to the art created by artists living and working in the present era. It encompasses a wide range of styles, mediums, and approaches, reflecting the diversity and complexity of the contemporary world. Contemporary Art often addresses current social, cultural, and political issues and pushes the boundaries of traditional artistic practices.
 
