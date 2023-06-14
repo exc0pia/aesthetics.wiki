@@ -1,4 +1,4 @@
-![Digital Art](assets/digital-art.jpg)
+![Digital Art](https://api.raindrop.io/v2/raindrop/591932030/file?type=image/jpeg)
 
 Digital art is a contemporary art form that utilizes digital technologies as a medium for artistic expression. It encompasses a wide range of artistic practices, including computer-generated artwork, interactive installations, virtual reality experiences, and digital photography.
 
