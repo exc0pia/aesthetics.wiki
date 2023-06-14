@@ -38,4 +38,4 @@ For more in-depth information and resources on Realism, refer to the bibliograph
 
 ---
 
-*This page is part of the [Aesthetic Movements Wiki](home.md). For more information about this wiki and how to contribute, please refer to the [Introduction](introduction.md) page.*
+*This page is part of the [Aesthetics Wiki](Home.md). For more information about this wiki and how to contribute, please refer to the [Introduction](introduction.md) page.*
