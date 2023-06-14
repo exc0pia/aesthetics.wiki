@@ -1,4 +1,4 @@
-![Bio Art](assets/bio-art.jpg)
+![Bio Art](https://api.raindrop.io/v2/raindrop/592032895/file?type=image/jpeg)
 
 Bio Art is an artistic practice that explores the intersection of art, biology, and technology. It involves the use of living organisms, genetic material, and scientific processes as artistic mediums. Bio Art blurs the boundaries between art, science, and ethics, raising questions about the relationship between humans, nature, and technology.
 
